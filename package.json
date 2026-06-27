@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-    "homepage": "https://rohansahani-70.github.io/your-repo-name",
+    "homepage": "https://rohansahani-70.github.io/Notes-app",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
